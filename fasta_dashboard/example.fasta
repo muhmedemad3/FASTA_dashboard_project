@@ -1,0 +1,11 @@
+>Example_1
+ACGTACGTACGTACGTACGT
+>Example_2
+GGCCATATGGCCATAT
+>Example_3_duplicate
+ACGTACGTACGTACGTACGT
+>Example_4_high_N
+ACGTNNNNACGT
+>Example_5_invalid
+ACGTXACGT
+>Example_6_empty
